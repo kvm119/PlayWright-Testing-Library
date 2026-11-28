@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+!.env.example
+
+# Test Execution Artifacts & Reports
+test-results/
+playwright-report/
+blob-report/
+reports/screenshots/
+reports/videos/
+reports/traces/
+playwright/.cache/
+playwright/.auth/
+
+# Debug and Snapshot dumps
+*.log
+add-*.yml
+admin-*.yml
+pom-*.txt
+.playwright-mcp/
+linkedinLoginState.json
+
+# OS and IDE
+.DS_Store
+Thumbs.db

@@ -1,0 +1,27 @@
+{
+  "login": {
+    "validAdmin": {
+      "username": "Admin",
+      "password": "admin123"
+    },
+    "unknownResetUser": "UnknownResetUser123"
+  },
+  "admin": {
+    "defaultRole": "ESS",
+    "defaultStatus": "Enabled",
+    "roles": {
+      "admin": "Admin",
+      "ess": "ESS"
+    },
+    "statuses": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "passwords": {
+      "strong": "Test@1234",
+      "weak": "Test123",
+      "minStrong": "Abcd@123",
+      "mismatch": "Different@1234"
+    }
+  }
+}
